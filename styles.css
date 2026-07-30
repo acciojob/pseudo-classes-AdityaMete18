@@ -1,1 +1,26 @@
 /*  your css code here. If applicable */
+#root{
+	background-color:rgb(135, 206, 235);
+}
+#first-child{
+	color:white;
+	background-color:black;
+}
+#last-child{
+	color:red;
+}
+.white{
+	background-color:white;
+	font-size:22px;
+	
+}
+.gray{
+	background-color:gray;
+}
+.pink{
+	background-color:pink;
+}
+#all{
+	width:50%;
+	padding:10px;
+}
